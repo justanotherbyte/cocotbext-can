@@ -6,7 +6,13 @@ The package requires Python 3.10 or later. The tested range with cocotb 2.1.0 is
 
 ## Connect a controller
 
-Install from the checkout with `uv add /path/to/cocotbext-can` in your test project. Create the bus after reset, when TX is recessive. Give the bus exclusive control of RX.
+Install from PyPi:
+
+```sh
+$ uv add cocotbext-can
+```
+
+Creating and testing a bus:
 
 ```python
 import cocotb
